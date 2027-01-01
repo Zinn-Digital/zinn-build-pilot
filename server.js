@@ -1,7 +1,7 @@
 // Small Express app: the Node half of the container hosting proof.
 const express = require("express");
 
-const VERSION = "v2";
+const VERSION = "preview131";
 const app = express();
 app.get("/", (_req, res) => {
   res.send(`<!doctype html><title>Node sample</title><h1>Node sample ${VERSION}</h1>`);
